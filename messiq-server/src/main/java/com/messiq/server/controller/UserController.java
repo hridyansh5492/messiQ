@@ -39,7 +39,7 @@ public class UserController {
         return ResponseEntity.ok(ApiResponse.success(users));
     }
 
-    @GetMapping("/{id}")
+    @GetMapping("/ {id}")
     public ResponseEntity<ApiResponse<UserDTO>> getUserById(@PathVariable("id") Long id) {
         return userService.getUserById(id)
                 .map(user -> ResponseEntity.ok(ApiResponse.success(user)))
