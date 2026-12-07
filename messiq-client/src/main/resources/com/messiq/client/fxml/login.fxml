@@ -52,7 +52,7 @@
     <VBox fx:id="registerFormBox" spacing="12" maxWidth="Infinity" visible="false" managed="false">
         <VBox spacing="4">
             <Label text="Username" styleClass="field-label"/>
-            <TextField fx:id="regUsernameField" promptText="e.g. raj" styleClass="input-field"/>
+            <TextField fx:id="regUsernameField" promptText="e.g. priya" styleClass="input-field"/>
         </VBox>
 
         <VBox spacing="4">
