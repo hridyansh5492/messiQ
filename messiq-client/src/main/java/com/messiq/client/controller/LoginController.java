@@ -67,24 +67,6 @@ public class LoginController {
     }
 
     @FXML
-    public void fillDemoHridyansh() {
-        loginUsernameField.setText("hridyansh");
-        loginPasswordField.setText("messiq123");
-    }
-
-    @FXML
-    public void fillDemoMegha() {
-        loginUsernameField.setText("megha");
-        loginPasswordField.setText("messiq123");
-    }
-
-    @FXML
-    public void fillDemoJanmejay() {
-        loginUsernameField.setText("janmejay");
-        loginPasswordField.setText("messiq123");
-    }
-
-    @FXML
     public void handleLogin(ActionEvent event) {
         String username = loginUsernameField.getText().trim();
         String password = loginPasswordField.getText();

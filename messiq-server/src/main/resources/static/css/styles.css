@@ -1560,15 +1560,6 @@ body.theme-dark .pinned-banner:hover {
     border-color: var(--online-green);
 }
 
-.demo-hints {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 6px;
-    font-size: 11.5px;
-    color: var(--composer-meta-text);
-}
-
 .chip {
     background-color: var(--chip-bg);
     border: none;
@@ -4711,16 +4702,6 @@ body.font-lg .msg-bubble span { font-size: 15.5px; }
         padding: 22px 18px !important;
         max-height: 90vh !important;
         overflow-y: auto !important;
-    }
-
-    .demo-hints {
-        flex-wrap: wrap;
-        gap: 4px;
-    }
-
-    .demo-hints .chip {
-        font-size: 11px;
-        padding: 3px 8px;
     }
 
     /* Mobile Settings Modal */
