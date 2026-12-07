@@ -2014,68 +2014,6 @@ body.theme-dark .home-nav {
     transform: translateY(-2px);
 }
 
-.hero-demo-bar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-    padding: 12px 22px;
-    background-color: var(--chip-bg);
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--sidebar-border);
-}
-
-.demo-label {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--contact-preview);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-}
-
-.demo-chips-row {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex-wrap: wrap;
-}
-
-.hero-demo-chip {
-    border: 1px solid var(--sidebar-border);
-    background-color: var(--composer-card-bg);
-    color: var(--contact-name);
-    padding: 5px 12px;
-    border-radius: var(--radius-pill);
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    transition: var(--transition);
-}
-
-.hero-demo-chip:hover {
-    border-color: var(--online-green);
-    background-color: var(--contact-hover);
-    transform: translateY(-1px);
-}
-
-.chip-avatar {
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    background-color: #181b1a;
-    color: #ffffff;
-    font-size: 9.5px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
 /* Section Shared */
 .section-container {
     max-width: 1100px;
@@ -4838,18 +4776,6 @@ body.font-lg .msg-bubble span { font-size: 15.5px; }
         width: 100%;
         justify-content: center;
         padding: 12px 18px;
-    }
-
-    .hero-demo-bar {
-        flex-direction: column;
-        gap: 8px;
-        align-items: center;
-    }
-
-    .demo-chips-row {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 6px;
     }
 
     .home-preview-section {

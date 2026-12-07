@@ -225,15 +225,6 @@ function scrollToSection(e, sectionId) {
 }
 
 /**
- * 1-Click Quick Demo Login from the Landing Page
- */
-function quickDemoLogin(username) {
-    fillDemo(username, 'messiq123');
-    openAuthModal('login');
-    executeLogin(username, 'messiq123');
-}
-
-/**
  * Display full-screen white background loading screen with centered spinner
  * before revealing the messiQ workspace dashboard
  */
@@ -323,11 +314,6 @@ function switchAuthTab(tab) {
         tabLogin.classList.remove('active');
         tabRegister.classList.add('active');
     }
-}
-
-function fillDemo(username, password) {
-    document.getElementById('loginIdentifier').value = username;
-    document.getElementById('loginPassword').value = password;
 }
 
 function showAuthAlert(msg, isSuccess = false) {

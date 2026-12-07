@@ -91,25 +91,6 @@
                             <span>Sign In to messiQ</span>
                         </button>
                     </div>
-
-                    <!-- Quick Demo Launcher -->
-                    <div class="hero-demo-bar">
-                        <span class="demo-label"><i class="fa-solid fa-bolt"></i> Quick Demo Logins:</span>
-                        <div class="demo-chips-row">
-                            <button type="button" class="hero-demo-chip" onclick="quickDemoLogin('hridyansh')" title="One-click login as Hridyansh Sati">
-                                <span class="chip-avatar">H</span>
-                                <span>hridyansh</span>
-                            </button>
-                            <button type="button" class="hero-demo-chip" onclick="quickDemoLogin('megha')" title="One-click login as Megha Dhami">
-                                <span class="chip-avatar">MD</span>
-                                <span>megha</span>
-                            </button>
-                            <button type="button" class="hero-demo-chip" onclick="quickDemoLogin('hrithik')" title="One-click login as Hrithik Bashera">
-                                <span class="chip-avatar">HB</span>
-                                <span>hrithik</span>
-                            </button>
-                        </div>
-                    </div>
                 </div>
             </section>
 
@@ -378,7 +359,7 @@
                 <div class="section-container">
                     <div class="cta-banner-box">
                         <h2>Experience Real-Time Messaging Now</h2>
-                        <p>Join messiQ in seconds or explore with pre-seeded demo accounts.</p>
+                        <p>Join messiQ in seconds and start messaging in real time.</p>
                         <div class="cta-banner-btns">
                             <button class="hero-cta-primary" onclick="openAuthModal('register')">
                                 <span>Create Your Account</span>
@@ -495,7 +476,7 @@
                 <form id="loginForm" class="auth-form" onsubmit="handleLogin(event)">
                     <div class="form-group">
                         <label for="loginIdentifier"><i class="fa-regular fa-user"></i> Username or Email</label>
-                        <input type="text" id="loginIdentifier" placeholder="e.g. johndoe or john@example.com" required autocomplete="username">
+                        <input type="text" id="loginIdentifier" placeholder="e.g. ashish or priya@example.com" required autocomplete="username">
                     </div>
                     <div class="form-group">
                         <label for="loginPassword"><i class="fa-solid fa-lock"></i> Password</label>
@@ -511,15 +492,15 @@
                 <form id="registerForm" class="auth-form hidden" onsubmit="handleRegister(event)">
                     <div class="form-group">
                         <label for="regUsername"><i class="fa-regular fa-user"></i> Username</label>
-                        <input type="text" id="regUsername" placeholder="e.g. johndoe" required minlength="3">
+                        <input type="text" id="regUsername" placeholder="e.g. raj" required minlength="3">
                     </div>
                     <div class="form-group">
                         <label for="regDisplayName"><i class="fa-regular fa-id-badge"></i> Full Name</label>
-                        <input type="text" id="regDisplayName" placeholder="e.g. John Doe" required>
+                        <input type="text" id="regDisplayName" placeholder="e.g. Priya Sharma" required>
                     </div>
                     <div class="form-group">
                         <label for="regEmail"><i class="fa-regular fa-envelope"></i> Email Address</label>
-                        <input type="email" id="regEmail" placeholder="john@example.com" required>
+                        <input type="email" id="regEmail" placeholder="priya@example.com" required>
                     </div>
                     <div class="form-group">
                         <label for="regPassword"><i class="fa-solid fa-lock"></i> Password</label>

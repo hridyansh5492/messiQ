@@ -37,7 +37,7 @@
     <VBox fx:id="loginFormBox" spacing="14" maxWidth="Infinity">
         <VBox spacing="6">
             <Label text="Username or Email" styleClass="field-label"/>
-            <TextField fx:id="loginUsernameField" promptText="e.g. johndoe" styleClass="input-field"/>
+            <TextField fx:id="loginUsernameField" promptText="e.g. ashish" styleClass="input-field"/>
         </VBox>
 
         <VBox spacing="6">
@@ -52,17 +52,17 @@
     <VBox fx:id="registerFormBox" spacing="12" maxWidth="Infinity" visible="false" managed="false">
         <VBox spacing="4">
             <Label text="Username" styleClass="field-label"/>
-            <TextField fx:id="regUsernameField" promptText="e.g. johndoe" styleClass="input-field"/>
+            <TextField fx:id="regUsernameField" promptText="e.g. raj" styleClass="input-field"/>
         </VBox>
 
         <VBox spacing="4">
             <Label text="Full Name" styleClass="field-label"/>
-            <TextField fx:id="regDisplayNameField" promptText="e.g. John Doe" styleClass="input-field"/>
+            <TextField fx:id="regDisplayNameField" promptText="e.g. Priya Sharma" styleClass="input-field"/>
         </VBox>
 
         <VBox spacing="4">
             <Label text="Email" styleClass="field-label"/>
-            <TextField fx:id="regEmailField" promptText="john@example.com" styleClass="input-field"/>
+            <TextField fx:id="regEmailField" promptText="priya@example.com" styleClass="input-field"/>
         </VBox>
 
         <VBox spacing="4">
