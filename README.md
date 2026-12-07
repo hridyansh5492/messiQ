@@ -1,4 +1,4 @@
-# messiQ - Real-Time Messenger Application
+# messiQ - Real-Time Messenger Application V1.0
 
 <div align="center">
 
