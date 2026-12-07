@@ -310,3 +310,4 @@ messiQ/
 ## 📜 Academic Declaration
 
 This application and documentation have been developed in partial fulfillment of the requirements for the award of the degree of **Bachelor of Computer Application (BCA)** at **Graphic Era Hill University, Bhimtal**, under the guidance of **Mr. Janmejay Pant**.
+Version 1.0
